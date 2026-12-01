@@ -27,17 +27,17 @@ python3 main.py  # интерактивный режим
 
 ```
 glebxdlol
-xieworld_vf
+xieworld_vf2
 @dsvsfb42
 ```
 
 ## Пример
 
 ```bash
-python3 main.py glebxdlol xieworld_vf
+python3 main.py glebxdlol xieworld_vf2
 ```
 
 ## Контакты автора
 
 - **Автор:** [@glebxdlol](https://t.me/glebxdlol)
-- **Канал:** [@xieworld_vf](https://t.me/xieworld_vf)
+- **Канал:** [@xieworld_vf2](https://t.me/xieworld_vf2)

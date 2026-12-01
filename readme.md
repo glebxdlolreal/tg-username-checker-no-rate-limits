@@ -27,17 +27,17 @@ Text file with one username per line. With or without `@`:
 
 ```
 glebxdlol
-xieworld_vf
+xieworld_vf2
 @dsvsfb42
 ```
 
 ## Example
 
 ```bash
-python3 main.py glebxdlol xieworld_vf
+python3 main.py glebxdlol xieworld_vf2
 ```
 
 ## Author's Contacts
 
 - **Author:** [@glebxdlol](https://t.me/glebxdlol)
-- **Channel:** [@xieworld_vf](https://t.me/xieworld_vf)
+- **Channel:** [@xieworld_vf2](https://t.me/xieworld_vf2)
