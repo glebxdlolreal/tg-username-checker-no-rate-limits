@@ -5,12 +5,12 @@ Check Telegram usernames via fragment.com API.
 ## Features
 
 - Checks if a username is taken or available
-- Detects user, channel, and bot
+- Detects user, channel, group, and bot
 - Shows DC (data center)
 - Shows avatar status
 - Shows premium status
-- Checks if Stars, Premium Gift, and Gram are available
-- Shows marketplace status (Sold / On auction / Banned / Unavailable)
+- Checks if Stars, Premium Gift, and NFT Gift transfer are available
+- Shows marketplace status (Sold / On auction / For sale / Available / Banned / Unavailable)
 - Shows sale price and purchase date for sold usernames
 
 ## Usage
